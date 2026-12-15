@@ -1,0 +1,17 @@
+# Program 97: Convert a List into a Tuple
+
+# Create a list
+numbers = [10, 20, 30, 40, 50]
+
+# Display the original list
+print("Original List:", numbers)
+
+# Convert the list into a tuple using tuple()
+converted_tuple = tuple(numbers)
+
+# Display the converted tuple
+print("Converted Tuple:", converted_tuple)
+
+# Expected Output:
+# Original List: [10, 20, 30, 40, 50]
+# Converted Tuple: (10, 20, 30, 40, 50)
