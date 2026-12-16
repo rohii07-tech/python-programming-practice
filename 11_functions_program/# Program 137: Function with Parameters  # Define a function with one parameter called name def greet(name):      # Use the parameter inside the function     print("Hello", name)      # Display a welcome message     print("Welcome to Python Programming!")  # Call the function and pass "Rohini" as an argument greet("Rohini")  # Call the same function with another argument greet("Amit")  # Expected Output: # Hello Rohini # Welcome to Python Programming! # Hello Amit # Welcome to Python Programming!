@@ -1,0 +1,27 @@
+
+# Program 138: Function with Return Value
+
+# Define a function with two parameters
+def add_numbers(a, b):
+
+    # Calculate the sum of both numbers
+    result = a + b
+
+    # Return the calculated result to the function caller
+    return result
+
+# Call the function and store its returned value
+total = add_numbers(10, 20)
+
+# Display the returned result
+print("Sum of two numbers:", total)
+
+# Call the function again with different arguments
+another_total = add_numbers(50, 30)
+
+# Display the second returned result
+print("Another sum:", another_total)
+
+# Expected Output:
+# Sum of two numbers: 30
+# Another sum: 80
